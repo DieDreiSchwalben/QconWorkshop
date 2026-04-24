@@ -1,0 +1,10 @@
+.idea
+.vscode
+*.iml
+.git
+.gitignore
+README.md
+CHEATSHEET.md
+HELP.md
+Dockerfile*
+.dockerignore
